@@ -1,0 +1,14 @@
+
+#EXTINF:0, Aljazire-Arabic-TO-Persian:
+http://5.202.184.78:8080/play/hls/e76e3756-bc60-4711-b235-3dc94421ae58/playlist.m3u8
+#EXTINF:0, Cnn: English to Persian
+http://5.202.184.78:8080/play/hls/e4d93c0e-5ad1-4c73-b0fb-98b3cc9a89f7/playlist.m3u8
+#EXTINF:0, TRT1: Turkish to Persian
+http://5.202.184.78:8080/play/hls/15a755d1-3d0e-4f8b-95aa-c7bd01e2f452/playlist.m3u8
+#EXTINF:0, i24: Hebrew to Persian
+http://5.202.184.78:8080/play/hls/e0fc658d-acf8-4de1-b85d-7135eef2448e/playlist.m3u8
+
+
+
+
+
